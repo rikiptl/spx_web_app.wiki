@@ -4,7 +4,7 @@ Save as: DEPLOYMENT_NGINX_HTTPS.md
 
 Goal
 
-Public site: https://gexgamma.live
+Public site: https://localhost
 
 Nginx terminates TLS (HTTPS)
 
